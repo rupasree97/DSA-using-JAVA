@@ -33,6 +33,7 @@ This project is intended for personal learning, interview preparation, and consi
 | [0628-maximum-product-of-three-numbers](https://github.com/rupasree97/DSA-using-JAVA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/rupasree97/DSA-using-JAVA/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0866-prime-palindrome](https://github.com/rupasree97/DSA-using-JAVA/tree/master/0866-prime-palindrome) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/rupasree97/DSA-using-JAVA/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/rupasree97/DSA-using-JAVA/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/rupasree97/DSA-using-JAVA/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/rupasree97/DSA-using-JAVA/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
@@ -139,6 +140,7 @@ This project is intended for personal learning, interview preparation, and consi
 | [0771-jewels-and-stones](https://github.com/rupasree97/DSA-using-JAVA/tree/master/0771-jewels-and-stones) |
 | [0904-fruit-into-baskets](https://github.com/rupasree97/DSA-using-JAVA/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/rupasree97/DSA-using-JAVA/tree/master/0992-subarrays-with-k-different-integers) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/rupasree97/DSA-using-JAVA/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1189-maximum-number-of-balloons](https://github.com/rupasree97/DSA-using-JAVA/tree/master/1189-maximum-number-of-balloons) |
 | [1331-rank-transform-of-an-array](https://github.com/rupasree97/DSA-using-JAVA/tree/master/1331-rank-transform-of-an-array) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/rupasree97/DSA-using-JAVA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -788,4 +790,8 @@ This project is intended for personal learning, interview preparation, and consi
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/rupasree97/DSA-using-JAVA/tree/master/0037-sudoku-solver) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/rupasree97/DSA-using-JAVA/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
